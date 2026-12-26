@@ -105,6 +105,16 @@ GTKWave was used to observe the clock, reset, and counter output waveforms.
 - Learning Verilog module and testbench development
 - Compiling, simulating, and analysing waveforms
 
+### Waveform Results
+
+**1. Initial reset and counting**
+
+![Initial Counting](./waveform_initial_counting.png)
+
+**2. Reset during counting**
+
+![Reset During Counting](./waveform_reset_during_counting.png)
+
 ## Author
 
 EEE Undergraduate Student
