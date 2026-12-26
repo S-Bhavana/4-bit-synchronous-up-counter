@@ -52,7 +52,9 @@ The following operations were tested in Logisim Evolution:
 
 ## Circuit Diagram
 
-![4-Bit Synchronous Up Counter](4-bit counter circuit.png)
+## Circuit Diagram
+
+![4-Bit Synchronous Up Counter](./4-bit%20counter%20circuit.png)
 
 ## Learning Outcomes
 - Understanding D flip-flops and sequential circuits
